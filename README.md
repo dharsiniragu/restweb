@@ -28,7 +28,7 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
-'''
+```
 welcome.html
 <html>
     <head>
@@ -445,7 +445,8 @@ footer
     width: 100%;
     bottom:0;
 }
-'''
+
+```
 
 ## OUTPUT:
 ![alt text](<Screenshot 2026-12-12 105830.png>)
